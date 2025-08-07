@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="info-section">
+            <h2>Enfomatik ye?</h2>
+            <p><strong>Enfomatik se syans ki etidye tretman otomatik enfòmasyon. <br>
+                Li enpòtan anpil nan lavi modèn paske li pèmèt nou kominike, travay, ak aprann pi fasil
+            </strong>
+            <body>
+                <style>
+                    body{
+                        background-color: aliceblue;
+
+                    }
+                    p {
+                       
+                        font-size: 2.5em;
+                        background: linear-gradient(90deg, #1d1b19, #776a6b);
+                        -webkit-background-clip: text;
+                        -webkit-text-fill-color: transparent;
+                        background-clip: text;
+                        padding: 16px
+                    }
+                    p{
+                        box-shadow: #1d1b19;
+                    }
+                     h2{
+                        font-size: 3em;
+                        text-align: center;
+                        padding: 16px;
+                     }
+                    
+
+                </style>
+                <script>
+                    // Animasyon sou tit la
+document.querySelector('h1').animate([
+    { transform: 'scale(1)', color: '#222' },
+    { transform: 'scale(1.1)', color: '#61dafb' },
+    { transform: 'scale(1)', color: '#222' }
+], {
+    duration: 2000,
+    iterations: Infinity
+});
+
+// Bouton pou montre/oswa kache lis tuto yo
+document.getElementById('showTips').onclick = function() {
+    const tips = document.getElementById('tipsList');
+    tips.style.display = tips.style.display === 'none' ? 'block' : 'none';
+};
+                </script>
+            </body>
+</body>
+</html>
